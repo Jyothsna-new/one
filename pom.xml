@@ -8,6 +8,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>in.javahome</groupId>
+         
     <artifactId>myweb</artifactId>
     <version>8.8.4</version>
     <packaging>war</packaging>
@@ -63,10 +64,6 @@
             <url>http://34.208.218.12:8081/repository/sample-snapshots/</url>
         </snapshotRepository>
     </distributionManagement>
-
-    <build>
-        <finalName>myweb</finalName>
-
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
